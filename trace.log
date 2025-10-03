@@ -1,0 +1,96 @@
+execve("./build/lab1/lab1", ["./build/lab1/lab1"], 0x7ffe50789a00 /* 27 vars */) = 0
+brk(NULL)                               = 0x55e4a0ddd000
+mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7faf177fb000
+access("/etc/ld.so.preload", R_OK)      = -1 ENOENT (No such file or directory)
+openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
+fstat(3, {st_mode=S_IFREG|0644, st_size=29935, ...}) = 0
+mmap(NULL, 29935, PROT_READ, MAP_PRIVATE, 3, 0) = 0x7faf177f3000
+close(3)                                = 0
+openat(AT_FDCWD, "/usr/local/lib64/libstdc++.so.6", O_RDONLY|O_CLOEXEC) = 3
+read(3, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+fstat(3, {st_mode=S_IFREG|0755, st_size=2488984, ...}) = 0
+mmap(NULL, 2506944, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3, 0) = 0x7faf1758e000
+mmap(0x7faf1762a000, 1216512, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x9c000) = 0x7faf1762a000
+mmap(0x7faf17753000, 581632, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x1c5000) = 0x7faf17753000
+mmap(0x7faf177e1000, 57344, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x252000) = 0x7faf177e1000
+mmap(0x7faf177ef000, 12480, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x7faf177ef000
+close(3)                                = 0
+openat(AT_FDCWD, "/usr/local/lib64/libgcc_s.so.1", O_RDONLY|O_CLOEXEC) = 3
+read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+fstat(3, {st_mode=S_IFREG|0644, st_size=904080, ...}) = 0
+mmap(NULL, 181160, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3, 0) = 0x7faf17561000
+mmap(0x7faf17565000, 143360, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x4000) = 0x7faf17565000
+mmap(0x7faf17588000, 16384, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x27000) = 0x7faf17588000
+mmap(0x7faf1758c000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x2b000) = 0x7faf1758c000
+close(3)                                = 0
+openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 3
+read(3, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0p\236\2\0\0\0\0\0"..., 832) = 832
+pread64(3, "\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0"..., 840, 64) = 840
+fstat(3, {st_mode=S_IFREG|0755, st_size=2003408, ...}) = 0
+pread64(3, "\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0"..., 840, 64) = 840
+mmap(NULL, 2055800, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3, 0) = 0x7faf1736b000
+mmap(0x7faf17393000, 1462272, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x28000) = 0x7faf17393000
+mmap(0x7faf174f8000, 352256, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x18d000) = 0x7faf174f8000
+mmap(0x7faf1754e000, 24576, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x1e2000) = 0x7faf1754e000
+mmap(0x7faf17554000, 52856, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x7faf17554000
+close(3)                                = 0
+openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libm.so.6", O_RDONLY|O_CLOEXEC) = 3
+read(3, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+fstat(3, {st_mode=S_IFREG|0644, st_size=977112, ...}) = 0
+mmap(NULL, 978968, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3, 0) = 0x7faf1727b000
+mmap(0x7faf1728c000, 512000, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x11000) = 0x7faf1728c000
+mmap(0x7faf17309000, 393216, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x8e000) = 0x7faf17309000
+mmap(0x7faf17369000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0xed000) = 0x7faf17369000
+close(3)                                = 0
+mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7faf17279000
+mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7faf17277000
+arch_prctl(ARCH_SET_FS, 0x7faf1727a580) = 0
+set_tid_address(0x7faf1727a850)         = 15501
+set_robust_list(0x7faf1727a860, 24)     = 0
+rseq(0x7faf1727a4a0, 0x20, 0, 0x53053053) = 0
+mprotect(0x7faf1754e000, 16384, PROT_READ) = 0
+mprotect(0x7faf17369000, 4096, PROT_READ) = 0
+mprotect(0x7faf1758c000, 4096, PROT_READ) = 0
+mprotect(0x7faf177e1000, 45056, PROT_READ) = 0
+mprotect(0x55e480159000, 4096, PROT_READ) = 0
+mprotect(0x7faf17831000, 8192, PROT_READ) = 0
+prlimit64(0, RLIMIT_STACK, NULL, {rlim_cur=8192*1024, rlim_max=RLIM64_INFINITY}) = 0
+munmap(0x7faf177f3000, 29935)           = 0
+futex(0x7faf177ef73c, FUTEX_WAKE_PRIVATE, 2147483647) = 0
+getrandom("\x1b\xd3\x53\x37\xe9\x18\x43\xd3", 8, GRND_NONBLOCK) = 8
+brk(NULL)                               = 0x55e4a0ddd000
+brk(0x55e4a0dfe000)                     = 0x55e4a0dfe000
+pipe2([3, 4], 0)                        = 0
+pipe2([5, 6], 0)                        = 0
+pipe2([7, 8], 0)                        = 0
+rt_sigprocmask(SIG_BLOCK, ~[], [], 8)   = 0
+clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x7faf1727a850) = 15502
+rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0
+rt_sigprocmask(SIG_BLOCK, ~[], [], 8)   = 0
+clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x7faf1727a850) = 15503
+rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0
+close(3)                                = 0
+close(5)                                = 0
+close(6)                                = 0
+close(8)                                = 0
+fstat(1, {st_mode=S_IFCHR|0620, st_rdev=makedev(0x88, 0), ...}) = 0
+write(1, "\320\222\320\262\320\265\320\264\320\270\321\202\320\265 \321\201\321\202\321\200\320\276\320\272\321\203 (\320\270\320"..., 45) = 45
+fstat(0, {st_mode=S_IFCHR|0620, st_rdev=makedev(0x88, 0), ...}) = 0
+read(0, "sasdasd   SAASDASD\n", 1024)   = 19
+write(4, "sasdasd   SAASDASD\n", 19)    = 19
+read(7, "sasdasd saasdasd\n", 1023)     = 17
+write(1, "\320\240\320\265\320\267\321\203\320\273\321\214\321\202\320\260\321\202: sasdasd saas"..., 37) = 37
+write(1, "\320\222\320\262\320\265\320\264\320\270\321\202\320\265 \321\201\321\202\321\200\320\276\320\272\321\203 (\320\270\320"..., 45) = 45
+read(0, "asjdhgajhd     asdjah\n", 1024) = 22
+write(4, "asjdhgajhd     asdjah\n", 22) = 22
+read(7, "asjdhgajhd asdjah\n", 1023)    = 18
+write(1, "\320\240\320\265\320\267\321\203\320\273\321\214\321\202\320\260\321\202: asjdhgajhd a"..., 38) = 38
+write(1, "\320\222\320\262\320\265\320\264\320\270\321\202\320\265 \321\201\321\202\321\200\320\276\320\272\321\203 (\320\270\320"..., 45) = 45
+read(0, "exit\n", 1024)                 = 5
+close(4)                                = 0
+close(7)                                = 0
+--- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=15502, si_uid=0, si_status=0, si_utime=1 /* 0.01 s */, si_stime=0} ---
+wait4(15502, NULL, 0, NULL)             = 15502
+wait4(15503, NULL, 0, NULL)             = 15503
+exit_group(0)                           = ?
++++ exited with 0 +++
