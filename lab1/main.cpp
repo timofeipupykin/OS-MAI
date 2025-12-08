@@ -1,6 +1,5 @@
 #include <iostream>
 #include <string>
-#include "solution.hpp"
 #include <unistd.h>
 #include <sys/wait.h>
 
