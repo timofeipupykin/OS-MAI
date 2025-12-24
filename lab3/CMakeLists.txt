@@ -11,13 +11,13 @@ add_executable(lab3
     src/solution.cpp
 )
 
-add_executable(child1
+add_executable(child1_3
     src/solution.cpp
     src/child1.cpp
 )
 
 
-add_executable(child2
+add_executable(child2_3
     src/solution.cpp
     src/child2.cpp
 )

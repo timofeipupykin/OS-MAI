@@ -30,7 +30,6 @@ int main() {
         msync(map1, SIZE, MS_SYNC);
         munmap(map1, SIZE);
 
-
         pid_t pid1 = fork();
         if (pid1 < 0) {
             perror("fork child1 failed");

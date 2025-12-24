@@ -26,9 +26,7 @@ public:
     template<typename U>
     bool operator!=(const STLAllocator<U>& other) const noexcept { return !(*this == other); }
 
-    // добавляем публичный геттер
     Allocator* getAllocator() const { return allocator_; }
 
-    // делаем STLAllocator<U> другом, чтобы можно было копировать
     template<typename U> friend class STLAllocator;
 };
